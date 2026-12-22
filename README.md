@@ -51,7 +51,7 @@ DataMigration 是一款基于 C#、.NET 和 WPF 开发的 Windows 数据迁移�
 安装 .NET 10 SDK 后，在源码目录运行
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\DataMigration_V0.9.8.7_Sanitized_Source\DataMigration_V0987\Build_V098.ps1
+例如：powershell -NoProfile -ExecutionPolicy Bypass -File .\DataMigration_V0.9.8.7_Sanitized_Source\DataMigration_V0987\Build_V098.ps1
 ```
 
 ## 📖 详细文档
@@ -66,29 +66,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\DataMigration_V0.9.8.7_San
 
 ## 📸 软件界面展示
 
-### 1. 软件主界面
-![软件主界面](Data/1.png)
-
-### 2. 平铺文件浏览
-![平铺文件浏览](Data/2.png)
-
-### 3. 详细信息浏览
-![详细信息浏览](Data/3.png)
-
-### 4. 迁移进度监控
-![迁移进度监控](Data/4.png)
-
-### 5. 硬盘 SMART 健康检测
-![SMART 检测](Data/5.png)
-
-### 6. 运行日志
-![运行日志](Data/6.png)
-
-### 7. 迁移结果与速度曲线
-![迁移结果](Data/7.png)
-
-### 8. HTML 迁移报告
-![迁移报告](Data/8.png)
-
-### 9. 后台迁移悬浮球
-![迁移悬浮球](Data/9.png)
+看链接🔗
